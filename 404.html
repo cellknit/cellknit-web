@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Cellknit Inc.</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .lost {
+      display: grid;
+      align-content: center;
+      min-height: calc(100vh - var(--header-h));
+      padding-block: 80px;
+      background: var(--night);
+      color: var(--on-night);
+    }
+
+    .lost h1 {
+      max-width: 16ch;
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 1rem + 5vw, 4.25rem);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+
+    .lost p {
+      max-width: 46ch;
+      margin: 24px 0 36px;
+      font-size: 1.1875rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="/" aria-label="Cellknit home">
+        <img src="/assets/img/cellknit-logo.png" width="600" height="204" alt="Cellknit">
+      </a>
+    </div>
+  </header>
+  <main class="lost">
+    <div class="wrap">
+      <h1>This page does not exist.</h1>
+      <p>The address may have changed. Everything about Cellknit and Threadrix™ is on the home page.</p>
+      <a class="btn btn--primary" href="/">Go to the home page</a>
+    </div>
+  </main>
+</body>
+
+</html>
